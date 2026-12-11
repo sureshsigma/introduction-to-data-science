@@ -1,0 +1,74 @@
+version: 1
+
+project:
+  title: Introduction to Data Science, Artificial Intelligence and Machine Learning
+  subtitle: Semester IV
+  description: Academic textbook for undergraduate students
+  authors:
+    - Suresh Parit
+
+  toc:
+    - file: index.md
+
+    - title: Unit I - Data Science, Probability and Probability Distribution
+      file: unit_1/index.md
+      children:
+      - file: unit_1/c01_introduction_to_datascience.md
+      - file: unit_1/c02_applications_evolution_and_components_datascience.md
+      - file: unit_1/c03_big_data.md
+      - file: unit_1/c04_set_theory.md
+      - file: unit_1/c05_set_theory.md
+      - file: unit_1/c06_probability.md
+      - file: unit_1/c07_probability.md
+      - file: unit_1/c08_probability.md
+      - file: unit_1/c09_probability.md
+      - file: unit_1/c10_probability.md
+      - file: unit_1/c11_probability.md
+      - file: unit_1/c12_pmf.md
+      - file: unit_1/c13_pmf.md
+      - file: unit_1/c14_pmf.md
+      - file: unit_1/c15_pmf.md
+      - file: unit_1/c16_pdf_cdf_expectation.md
+      - file: unit_1/c17_exp.md
+      - file: unit_1/c18_weibull.md
+      - file: unit_1/c19_normal.md
+      - file: unit_1/c20_chi2_t.md
+
+    - title: Unit II - Sampling and Exploratory Data Analysis
+      file: unit_2/index.md
+      children:
+      - file: unit_2/c01_sampling.md
+      - file: unit_2/c02_sampling.md
+      - file: unit_2/c03_srs.md
+      - file: unit_2/c04_stratified.md
+      - file: unit_2/c05_systematic.md
+      - file: unit_2/c06_cluster.md
+      - file: unit_2/c07_eda.md
+      - file: unit_2/c08_eda.md    
+      - file: unit_2/c09_data_preprocessing.md    
+
+    - title: Unit III - Introduction to AI and ML
+      file: unit_3/index.md
+      children:
+      - file: unit_3/c01_predictive_modeling.md
+      - file: unit_3/c02_intro_to_ml.md
+      - file: unit_3/c03_types_of_ml.md
+      - file: unit_3/c04_intro_to_ai.md
+
+    - title: Unit IV - Types of Machine Learning Algorithms
+      file: unit_4/index.md
+      children:
+      - file: unit_4/c01_supervised_learning.md
+      - file: unit_4/c02_model_evaluation.md
+      - file: unit_4/c03_logistic_regression.md
+      - file: unit_4/c04_cart.md      
+      - file: unit_4/c05_random_forest.md   
+      - file: unit_4/c06_boosting.md   
+      - file: unit_4/c07_knn.md  
+      - file: unit_4/c08_svm.md  
+      - file: unit_4/c09_ann.md  
+      - file: unit_4/c10_unsupervised_learning.md  
+      - file: unit_4/c11_association_mining.md  
+      - file: unit_4/c12_reinforcement_learning.md  
+site:
+  template: book-theme 
